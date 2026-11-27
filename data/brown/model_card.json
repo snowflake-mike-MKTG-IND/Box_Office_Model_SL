@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-20T22:01:20",
+ "generated_at": "2026-11-27T22:01:17",
  "model": "OW_PREDICTION_V31",
  "production_version": "V7",
  "versions": [
@@ -82,14 +82,23 @@
  },
  "live": {
   "last_180_days": {
-   "FILMS": 22,
-   "MEDIAN_APE_PCT": 51.5,
-   "IN_RANGE_PCT": 50,
-   "TIER_HIT_PCT": 68.2,
+   "FILMS": 23,
+   "MEDIAN_APE_PCT": 50.8,
+   "IN_RANGE_PCT": 47.8,
+   "TIER_HIT_PCT": 69.6,
    "SINCE": "2026-07-17",
-   "THROUGH": "2026-11-13"
+   "THROUGH": "2026-11-20"
   },
   "recent": [
+   {
+    "FILM": "The Hunger Games: Sunrise on the Reaping",
+    "RELEASE_DATE": "2026-11-20",
+    "RECORD": "V31v7@D3",
+    "PRED_M": 61.6,
+    "ACTUAL_M": 119.3,
+    "ABS_ERR_PCT": 48.0,
+    "IN_RANGE": false
+   },
    {
     "FILM": "How to Rob a Bank",
     "RELEASE_DATE": "2026-11-13",
@@ -127,15 +136,6 @@
     "IN_RANGE": true
    },
    {
-    "FILM": "Sense and Sensibility",
-    "RELEASE_DATE": "2026-10-16",
-    "RECORD": "V31v5@D3",
-    "PRED_M": 8.8,
-    "ACTUAL_M": 7.2,
-    "ABS_ERR_PCT": 22.0,
-    "IN_RANGE": true
-   },
-   {
     "FILM": "Whalefall",
     "RELEASE_DATE": "2026-10-16",
     "RECORD": "V31v5@D3",
@@ -145,12 +145,12 @@
     "IN_RANGE": true
    },
    {
-    "FILM": "Other Mommy",
-    "RELEASE_DATE": "2026-10-09",
-    "RECORD": "V31@D21",
-    "PRED_M": 14.9,
-    "ACTUAL_M": 27.8,
-    "ABS_ERR_PCT": 47.0,
+    "FILM": "Sense and Sensibility",
+    "RELEASE_DATE": "2026-10-16",
+    "RECORD": "V31v5@D3",
+    "PRED_M": 8.8,
+    "ACTUAL_M": 7.2,
+    "ABS_ERR_PCT": 22.0,
     "IN_RANGE": true
    },
    {
@@ -163,13 +163,13 @@
     "IN_RANGE": false
    },
    {
-    "FILM": "Digger",
-    "RELEASE_DATE": "2026-10-02",
+    "FILM": "Other Mommy",
+    "RELEASE_DATE": "2026-10-09",
     "RECORD": "V31@D21",
-    "PRED_M": 18.5,
-    "ACTUAL_M": 8,
-    "ABS_ERR_PCT": 131.0,
-    "IN_RANGE": false
+    "PRED_M": 14.9,
+    "ACTUAL_M": 27.8,
+    "ABS_ERR_PCT": 47.0,
+    "IN_RANGE": true
    },
    {
     "FILM": "Verity",
@@ -178,6 +178,15 @@
     "PRED_M": 14.2,
     "ACTUAL_M": 32,
     "ABS_ERR_PCT": 56.0,
+    "IN_RANGE": false
+   },
+   {
+    "FILM": "Digger",
+    "RELEASE_DATE": "2026-10-02",
+    "RECORD": "V31@D21",
+    "PRED_M": 18.5,
+    "ACTUAL_M": 8,
+    "ABS_ERR_PCT": 131.0,
     "IN_RANGE": false
    },
    {
@@ -260,15 +269,6 @@
     "ACTUAL_M": 5.5,
     "ABS_ERR_PCT": 15.0,
     "IN_RANGE": true
-   },
-   {
-    "FILM": "Super Troopers 3",
-    "RELEASE_DATE": "2026-08-07",
-    "RECORD": "V31@D7",
-    "PRED_M": 6.4,
-    "ACTUAL_M": 4,
-    "ABS_ERR_PCT": 59.0,
-    "IN_RANGE": false
    }
   ],
   "note": "graded predictions of record (closest horizon before release) against opening weekends"
@@ -281,7 +281,7 @@
    "VALUE": 3.0,
    "TARGET": "<= 0 green, >= 1 red",
    "STATUS": "RED",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "escapes",
@@ -290,7 +290,7 @@
    "VALUE": 0.0,
    "TARGET": "<= 0 green, >= 1 red",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -305,10 +305,10 @@
    "BENCH": "forecast",
    "METRIC": "beats_naive",
    "SCOPE": "all",
-   "VALUE": 0.1339465249042049,
+   "VALUE": 0.15087539466812183,
    "TARGET": "model median APE below naive",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -317,16 +317,16 @@
    "VALUE": null,
    "TARGET": "",
    "STATUS": "NO DATA",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
    "METRIC": "bias_log",
-   "SCOPE": "d21",
-   "VALUE": -0.19224015045664147,
+   "SCOPE": "all",
+   "VALUE": 0.18793392455826227,
    "TARGET": "|bias| < 0.25",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -335,7 +335,7 @@
    "VALUE": 0.2058447710381982,
    "TARGET": "|bias| < 0.25",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -344,7 +344,7 @@
    "VALUE": 0.29981659051880166,
    "TARGET": "|bias| < 0.25",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -353,25 +353,25 @@
    "VALUE": -0.7382395133728573,
    "TARGET": "|bias| < 0.25",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
    "METRIC": "bias_log",
-   "SCOPE": "all",
-   "VALUE": 0.17165609149069155,
+   "SCOPE": "d21",
+   "VALUE": -0.19224015045664147,
    "TARGET": "|bias| < 0.25",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
    "METRIC": "coverage",
    "SCOPE": "d3",
-   "VALUE": 0.5833333333333334,
+   "VALUE": 0.5714285714285714,
    "TARGET": "backtest V5/V7 expects 69%",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -380,25 +380,7 @@
    "VALUE": 0.4,
    "TARGET": "backtest V5 expects 65%",
    "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "coverage",
-   "SCOPE": "d7",
-   "VALUE": 0.5,
-   "TARGET": "backtest V5 expects 70%",
-   "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "coverage",
-   "SCOPE": "d14",
-   "VALUE": 0.0,
-   "TARGET": "backtest V5 expects 70%",
-   "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -407,7 +389,25 @@
    "VALUE": 0.5,
    "TARGET": "backtest V5/V7 expects 68%",
    "STATUS": "AMBER",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "coverage",
+   "SCOPE": "d14",
+   "VALUE": 0.0,
+   "TARGET": "backtest V5 expects 70%",
+   "STATUS": "INSUFFICIENT",
+   "RUN_AT": "2026-11-20T14:10:00.999000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "coverage",
+   "SCOPE": "d7",
+   "VALUE": 0.5,
+   "TARGET": "backtest V5 expects 70%",
+   "STATUS": "INSUFFICIENT",
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -416,34 +416,7 @@
    "VALUE": 1.0,
    "TARGET": "films whose prediction moves >10% on today's data",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "median_ape",
-   "SCOPE": "d3",
-   "VALUE": 0.5044549681572145,
-   "TARGET": "backtest V5/V7 band p05-p95",
-   "STATUS": "RED",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "median_ape",
-   "SCOPE": "all",
-   "VALUE": 0.5150831700401086,
-   "TARGET": "backtest V5/V7 band p05-p95",
-   "STATUS": "RED",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "median_ape",
-   "SCOPE": "d14",
-   "VALUE": 0.522045392014277,
-   "TARGET": "backtest V5 band p05-p95",
-   "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -452,7 +425,16 @@
    "VALUE": 0.36740640281301296,
    "TARGET": "backtest V5 band p05-p95",
    "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "median_ape",
+   "SCOPE": "d3",
+   "VALUE": 0.5044549681572145,
+   "TARGET": "backtest V5/V7 band p05-p95",
+   "STATUS": "RED",
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "forecast",
@@ -461,7 +443,25 @@
    "VALUE": 0.5551186351473525,
    "TARGET": "backtest V5 band p05-p95",
    "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "median_ape",
+   "SCOPE": "d14",
+   "VALUE": 0.522045392014277,
+   "TARGET": "backtest V5 band p05-p95",
+   "STATUS": "INSUFFICIENT",
+   "RUN_AT": "2026-11-20T14:10:00.999000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "median_ape",
+   "SCOPE": "all",
+   "VALUE": 0.5150831700401086,
+   "TARGET": "backtest V5/V7 band p05-p95",
+   "STATUS": "RED",
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "kat",
@@ -470,7 +470,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-13T14:08:37.637000"
+   "RUN_AT": "2026-11-20T14:27:30.990000"
   },
   {
    "BENCH": "kat",
@@ -479,7 +479,7 @@
    "VALUE": 1.0,
    "TARGET": "<= 0 green, >= 1 red",
    "STATUS": "RED",
-   "RUN_AT": "2026-11-13T14:08:37.637000"
+   "RUN_AT": "2026-11-20T14:27:30.990000"
   },
   {
    "BENCH": "kat",
@@ -488,7 +488,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-13T14:08:37.637000"
+   "RUN_AT": "2026-11-20T14:27:30.990000"
   },
   {
    "BENCH": "kat",
@@ -497,7 +497,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-13T14:08:37.637000"
+   "RUN_AT": "2026-11-20T14:27:30.990000"
   },
   {
    "BENCH": "kat",
@@ -506,7 +506,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-13T14:08:37.637000"
+   "RUN_AT": "2026-11-20T14:27:30.990000"
   },
   {
    "BENCH": "kat",
@@ -515,7 +515,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-13T14:08:37.637000"
+   "RUN_AT": "2026-11-20T14:27:30.990000"
   },
   {
    "BENCH": "kat",
@@ -524,7 +524,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-13T14:08:37.637000"
+   "RUN_AT": "2026-11-20T14:27:30.990000"
   },
   {
    "BENCH": "kat",
@@ -533,7 +533,7 @@
    "VALUE": 1.0,
    "TARGET": "known answer reproduced",
    "STATUS": "FAIL",
-   "RUN_AT": "2026-11-13T14:08:37.637000"
+   "RUN_AT": "2026-11-20T14:27:30.990000"
   },
   {
    "BENCH": "lessons",
@@ -542,16 +542,16 @@
    "VALUE": 0.0,
    "TARGET": "<= 0 green, >= 1 red",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "reviews",
    "METRIC": "gruney_evidence_rate",
    "SCOPE": "30d",
-   "VALUE": 0.9958333333333333,
+   "VALUE": 0.9960159362549801,
    "TARGET": ">= 0.9 green, < 0.7 red",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-13T14:03:27.288000"
+   "RUN_AT": "2026-11-20T14:10:00.999000"
   },
   {
    "BENCH": "reviews",

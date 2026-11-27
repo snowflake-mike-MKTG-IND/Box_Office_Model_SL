@@ -1,6 +1,45 @@
 {
- "generated_at": "2026-11-20T22:01:21",
+ "generated_at": "2026-11-27T22:01:18",
  "studies": [
+  {
+   "STUDY_ID": "S-1126-1e7773",
+   "TITLE": "Training universe: OW>$7M vs THEATER_COUNT>=1000",
+   "HYPOTHESIS": "Training on films with OW > $7M (or the union with THEATER_COUNT>=1000) lowers aLoss on scoring-universe holdout films vs the current THEATER_COUNT>=1000 filter",
+   "PRIMARY_METRIC": "aLoss r=2, latest-per-film, paired film bootstrap",
+   "DECISION_RULE": "Adopt if Holm-adjusted 95% CI excludes 0 in favour of the arm and no horizon or size tier worsens by >0.02; else no-change",
+   "HORIZONS": "21,14,7,3",
+   "STATUS": "OPEN",
+   "OUTCOME": null,
+   "RESULT": null,
+   "OPENED_AT": "2026-11-26T08:01:58.569000",
+   "CLOSED_AT": null
+  },
+  {
+   "STUDY_ID": "S-1123-afe2ae",
+   "TITLE": "snowflake-decision mis-prediction flag on V7 scores (Mike-approved 2026-11-23)",
+   "HYPOTHESIS": "AI_COMPLETE snowflake-decision on an as-of dossier flags V7 misses (|log err|>0.34 or outside range) with higher recall than a threshold rule at equal or lower false alarms",
+   "PRIMARY_METRIC": "combined miss recall and false-alarm rate on eval blocks 5-8, film bootstrap CIs",
+   "DECISION_RULE": "Shadow B or C only if recall minus A has CI excluding 0 (Holm over B,C) and false alarms <= A; else tie/no-change",
+   "HORIZONS": "14,7,3",
+   "STATUS": "CLOSED",
+   "OUTCOME": "no-change",
+   "RESULT": "Eval blocks 5-8 (68 films, 203 rows, 44% misses): miss recall A 0.36 / B 0.48 / C 0.38; false alarms A 0.60 / B 0.81 / C 0.57. B-A recall +0.12 [-0.04,+0.29] with FA +0.21 [+0.08,+0.34]; C-A recall +0.02 [-0.12,+0.18], FA -0.03 [-0.16,+0.12]. Neither passes the rule. Precision 0.26-0.30 vs ~0.22-0.26 shuffled. Live misses: B 6/9 right direction, C 5/9, A 1/9; B and C flag Hunger Games 1280 as OVER (wrong). 629 calls, 1.67M prompt tokens.",
+   "OPENED_AT": "2026-11-23T15:55:25.473000",
+   "CLOSED_AT": "2026-11-23T15:59:40.710000"
+  },
+  {
+   "STUDY_ID": "S-1123-765dcd",
+   "TITLE": "Retrain + live-miss diagnostics (Nov 2026)",
+   "HYPOTHESIS": "Same-recipe retrain on films through 2026-11-22 is at least as good as V7; raw-demand/surge features, skew-free (day -(H+1)) demand, classifier raw demand, or removing IP interactions reduce aLoss vs V7 recipe",
+   "PRIMARY_METRIC": "aLoss r=2, latest horizon, paired film bootstrap vs BASE; per horizon and <$60M/>=$60M",
+   "DECISION_RULE": "Recommend if latest aLoss CI < 0 and no horizon/subgroup significantly worse (Holm); LAG1 recommend if not significantly worse; tie -> shadow",
+   "HORIZONS": "21,14,7,3",
+   "STATUS": "CLOSED",
+   "OUTCOME": "recommend",
+   "RESULT": "n=136 films, 8-block temporal, paired vs same-day BASE (V7 recipe; latest aLoss 0.508). STALE (42-day-old training) worse: latest +0.013 [-0.004,+0.031], d-14 +0.024 [+0.006,+0.042] Holm p=0.031 -> freshness matters; recommend same-recipe retrain (272 films). LAG1 (skew-free day -(H+1) demand) tie: latest -0.006 [-0.021,+0.009], not worse at any horizon/subgroup -> recommend aligning train with score. RAW +0.001 [-0.011,+0.013], CLFRAW +0.001 [-0.011,+0.013], NOIPX +0.009 [-0.013,+0.031] ties -> no change; COMBO worse at d-14 +0.023 [+0.007,+0.039] and d-7 -> no change. Diagnostics: <$10M films over-predicted in backtest too (log bias +0.24, 71% over, n=49; no arm fixes it); P_LARGE frozen d7->d3 in 81/136 holdout films (65 at exactly 0), isotonic step by construction; female-keyword proxy no residual signal (n=27, p=0.32).",
+   "OPENED_AT": "2026-11-23T10:51:33.506000",
+   "CLOSED_AT": "2026-11-23T11:03:24.079000"
+  },
   {
    "STUDY_ID": "S-1119-4d8b13",
    "TITLE": "Calibration round 2: adaptive, recency-weighted and Mondrian-by-tier conformal on live-like inputs",
@@ -431,7 +470,41 @@
    "CLOSED_AT": "2026-10-22T09:06:38.903000"
   }
  ],
- "challengers": [],
- "shadow": [],
+ "challengers": [
+  {
+   "NAME": "RETRAIN_LAG1_20261123",
+   "STUDY_ID": "S-1123-765dcd",
+   "DESCRIPTION": "V7 recipe retrained on 272 films with demand features from day -(H+1), matching what the morning scorer sees",
+   "STATUS": "ACTIVE",
+   "REGISTERED_AT": "2026-11-23T11:03:36.990000",
+   "RETIRED_AT": null,
+   "RETIRE_REASON": null
+  },
+  {
+   "NAME": "RETRAIN_20261123",
+   "STUDY_ID": "S-1123-765dcd",
+   "DESCRIPTION": "V7 recipe retrained on 272 films (actuals through 2026-11-13 releases)",
+   "STATUS": "ACTIVE",
+   "REGISTERED_AT": "2026-11-23T11:03:36.945000",
+   "RETIRED_AT": null,
+   "RETIRE_REASON": null
+  }
+ ],
+ "shadow": [
+  {
+   "CHALLENGER": "RETRAIN_20261123",
+   "FORECASTS": 7,
+   "FILMS": 2,
+   "FIRST_AT": "2026-11-23T12:04:35.904000",
+   "LAST_AT": "2026-11-27T12:04:14.853000"
+  },
+  {
+   "CHALLENGER": "RETRAIN_LAG1_20261123",
+   "FORECASTS": 7,
+   "FILMS": 2,
+   "FIRST_AT": "2026-11-23T12:04:36.347000",
+   "LAST_AT": "2026-11-27T12:04:15.309000"
+  }
+ ],
  "note": "Brown's pre-registered studies, challenger models and shadow forecasts (no inputs or evidence files)"
 }
