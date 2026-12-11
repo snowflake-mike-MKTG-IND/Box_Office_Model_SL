@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-11-27T22:01:18",
+ "generated_at": "2026-12-11T22:01:18",
  "studies": [
+  {
+   "STUDY_ID": "S-1211-d66ffc",
+   "TITLE": "Midweek openers: exclude or weekday flag vs V7 (first Fri-Sun target)",
+   "HYPOTHESIS": "Dropping the 23 midweek openers from training (A) or adding a MIDWEEK_OPEN flag (B) lowers latest-horizon aLoss r=2 vs a same-day V7-recipe baseline on the temporal holdout",
+   "PRIMARY_METRIC": "aLoss r=2, latest horizon per film, paired film bootstrap 10k, Holm across A,B",
+   "DECISION_RULE": "Recommend if Holm 95% CI upper < 0 and no horizon or size subgroup worse by more than its CI half-width; else no-change",
+   "HORIZONS": "21,14,7,3",
+   "STATUS": "CLOSED",
+   "OUTCOME": "no-change",
+   "RESULT": "Neither arm beats a same-day V7-recipe baseline (138 holdout films, latest aLoss 0.479). A_EXCLUDE +0.010 [-0.008,+0.028], worse <$60M +0.017 [+0.001,+0.033]; B_WEEKDAY +0.011 [-0.013,+0.034]; all horizons tie. Only 11 midweek openers in the model frame (7 in holdout); B lowers their latest aLoss 0.69->0.51 and range misses -5.1 pts [-10.1,-0.7] pooled, both secondary and unregistered as decisive. Keep the first Fri-Sun target. Arm C (first-3-day target) not run: no daily grosses in SPARK_PAR_DEMO.",
+   "OPENED_AT": "2026-12-11T08:03:23.830000",
+   "CLOSED_AT": "2026-12-11T08:06:58.817000"
+  },
+  {
+   "STUDY_ID": "S-1204-c398b3",
+   "TITLE": "Missingness: indicators / native NaN vs fillna(0)",
+   "HYPOTHESIS": "Explicit missingness indicators (A) or CatBoost native NaN (B) for demand and comment features lower latest-per-film aLoss r=2 vs the V7 fillna(0) recipe",
+   "PRIMARY_METRIC": "aLoss r=2 latest-per-film, temporal holdout",
+   "DECISION_RULE": "Recommend if Holm-adjusted 95% CI upper bound < 0 and no horizon/size subgroup worse by more than its CI half-width; CI spanning 0 = no-change; <15 holdout films with missing data = inconclusive",
+   "HORIZONS": "21,14,7,3",
+   "STATUS": "CLOSED",
+   "OUTCOME": "inconclusive",
+   "RESULT": "Underpowered by pre-registered rule: 5 of 138 holdout films (2 at their latest horizon) have any source fully missing (Trends 8, Wiki 10, comments 4 of 1094 rows); rule floor is 15. Arms A/B not run. Keep fillna(0). The SQL already COALESCEs these features to 0, so missing and measured-zero are indistinguishable in the frame.",
+   "OPENED_AT": "2026-12-04T08:02:24.621000",
+   "CLOSED_AT": "2026-12-10T08:03:20.668000"
+  },
   {
    "STUDY_ID": "S-1126-1e7773",
    "TITLE": "Training universe: OW>$7M vs THEATER_COUNT>=1000",
@@ -8,11 +34,11 @@
    "PRIMARY_METRIC": "aLoss r=2, latest-per-film, paired film bootstrap",
    "DECISION_RULE": "Adopt if Holm-adjusted 95% CI excludes 0 in favour of the arm and no horizon or size tier worsens by >0.02; else no-change",
    "HORIZONS": "21,14,7,3",
-   "STATUS": "OPEN",
-   "OUTCOME": null,
-   "RESULT": null,
+   "STATUS": "CLOSED",
+   "OUTCOME": "no-change",
+   "RESULT": "Keep THEATER_COUNT>=1000. A1 (train on OW>$7M) is worse: latest-per-film aLoss 0.562 vs 0.480, diff +0.081 [95% CI +0.032, +0.132], Holm p=0.001, n=128 eval films (2,000+ screens); worse at every horizon and under $60M (+0.095 [+0.037,+0.155], n=106), tie over $60M (+0.017 [-0.033,+0.072], n=22); under-$60M log bias +0.10 vs -0.02. A2 (union) adds 1 film and ties: +0.002 [-0.000,+0.004]. Same-day A0 does not reproduce V7 registered numbers (137 films, aLoss 0.506 vs 0.524; known data drift since 10-17).",
    "OPENED_AT": "2026-11-26T08:01:58.569000",
-   "CLOSED_AT": null
+   "CLOSED_AT": "2026-12-03T08:06:31.551000"
   },
   {
    "STUDY_ID": "S-1123-afe2ae",
@@ -493,17 +519,17 @@
  "shadow": [
   {
    "CHALLENGER": "RETRAIN_20261123",
-   "FORECASTS": 7,
-   "FILMS": 2,
+   "FORECASTS": 18,
+   "FILMS": 7,
    "FIRST_AT": "2026-11-23T12:04:35.904000",
-   "LAST_AT": "2026-11-27T12:04:14.853000"
+   "LAST_AT": "2026-12-08T12:04:18.571000"
   },
   {
    "CHALLENGER": "RETRAIN_LAG1_20261123",
-   "FORECASTS": 7,
-   "FILMS": 2,
+   "FORECASTS": 18,
+   "FILMS": 7,
    "FIRST_AT": "2026-11-23T12:04:36.347000",
-   "LAST_AT": "2026-11-27T12:04:15.309000"
+   "LAST_AT": "2026-12-08T12:04:17.650000"
   }
  ],
  "note": "Brown's pre-registered studies, challenger models and shadow forecasts (no inputs or evidence files)"

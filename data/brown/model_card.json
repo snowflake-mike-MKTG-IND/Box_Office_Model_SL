@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T22:01:17",
+ "generated_at": "2026-12-11T22:01:16",
  "model": "OW_PREDICTION_V31",
  "production_version": "V7",
  "versions": [
@@ -82,14 +82,32 @@
  },
  "live": {
   "last_180_days": {
-   "FILMS": 23,
-   "MEDIAN_APE_PCT": 50.8,
-   "IN_RANGE_PCT": 47.8,
-   "TIER_HIT_PCT": 69.6,
-   "SINCE": "2026-07-17",
-   "THROUGH": "2026-11-20"
+   "FILMS": 27,
+   "MEDIAN_APE_PCT": 48.6,
+   "IN_RANGE_PCT": 55.6,
+   "TIER_HIT_PCT": 74.1,
+   "SINCE": "2026-07-10",
+   "THROUGH": "2026-12-04"
   },
   "recent": [
+   {
+    "FILM": "Violent Night 2",
+    "RELEASE_DATE": "2026-12-04",
+    "RECORD": "V31v7@D3",
+    "PRED_M": 8.4,
+    "ACTUAL_M": 7.6,
+    "ABS_ERR_PCT": 11.0,
+    "IN_RANGE": true
+   },
+   {
+    "FILM": "Focker-in-Law",
+    "RELEASE_DATE": "2026-11-25",
+    "RECORD": "V31v7@D3",
+    "PRED_M": 21.4,
+    "ACTUAL_M": 25.6,
+    "ABS_ERR_PCT": 17.0,
+    "IN_RANGE": true
+   },
    {
     "FILM": "The Hunger Games: Sunrise on the Reaping",
     "RELEASE_DATE": "2026-11-20",
@@ -106,6 +124,15 @@
     "PRED_M": 6.2,
     "ACTUAL_M": 5.2,
     "ABS_ERR_PCT": 19.0,
+    "IN_RANGE": true
+   },
+   {
+    "FILM": "Ebenezer: A Christmas Carol",
+    "RELEASE_DATE": "2026-11-13",
+    "RECORD": "V31v7@D3",
+    "PRED_M": 19.6,
+    "ACTUAL_M": 19,
+    "ABS_ERR_PCT": 3.0,
     "IN_RANGE": true
    },
    {
@@ -127,21 +154,21 @@
     "IN_RANGE": true
    },
    {
-    "FILM": "Street Fighter",
-    "RELEASE_DATE": "2026-10-16",
-    "RECORD": "V31v5@D3",
-    "PRED_M": 55.7,
-    "ACTUAL_M": 30.8,
-    "ABS_ERR_PCT": 81.0,
-    "IN_RANGE": true
-   },
-   {
     "FILM": "Whalefall",
     "RELEASE_DATE": "2026-10-16",
     "RECORD": "V31v5@D3",
     "PRED_M": 11.8,
     "ACTUAL_M": 7.8,
     "ABS_ERR_PCT": 50.0,
+    "IN_RANGE": true
+   },
+   {
+    "FILM": "Street Fighter",
+    "RELEASE_DATE": "2026-10-16",
+    "RECORD": "V31v5@D3",
+    "PRED_M": 55.7,
+    "ACTUAL_M": 30.8,
+    "ABS_ERR_PCT": 81.0,
     "IN_RANGE": true
    },
    {
@@ -154,15 +181,6 @@
     "IN_RANGE": true
    },
    {
-    "FILM": "The Social Reckoning",
-    "RELEASE_DATE": "2026-10-09",
-    "RECORD": "V31@D21",
-    "PRED_M": 10.1,
-    "ACTUAL_M": 5,
-    "ABS_ERR_PCT": 100.0,
-    "IN_RANGE": false
-   },
-   {
     "FILM": "Other Mommy",
     "RELEASE_DATE": "2026-10-09",
     "RECORD": "V31@D21",
@@ -170,6 +188,15 @@
     "ACTUAL_M": 27.8,
     "ABS_ERR_PCT": 47.0,
     "IN_RANGE": true
+   },
+   {
+    "FILM": "The Social Reckoning",
+    "RELEASE_DATE": "2026-10-09",
+    "RECORD": "V31@D21",
+    "PRED_M": 10.1,
+    "ACTUAL_M": 5,
+    "ABS_ERR_PCT": 100.0,
+    "IN_RANGE": false
    },
    {
     "FILM": "Verity",
@@ -235,15 +262,6 @@
     "IN_RANGE": false
    },
    {
-    "FILM": "Mutiny",
-    "RELEASE_DATE": "2026-08-21",
-    "RECORD": "V31@D3",
-    "PRED_M": 11.8,
-    "ACTUAL_M": 7.5,
-    "ABS_ERR_PCT": 57.0,
-    "IN_RANGE": false
-   },
-   {
     "FILM": "Insidious Out Of The Further",
     "RELEASE_DATE": "2026-08-21",
     "RECORD": "V31@D3",
@@ -251,24 +269,6 @@
     "ACTUAL_M": 25.1,
     "ABS_ERR_PCT": 49.0,
     "IN_RANGE": false
-   },
-   {
-    "FILM": "The End of Oak Street",
-    "RELEASE_DATE": "2026-08-14",
-    "RECORD": "V31@D3",
-    "PRED_M": 24.2,
-    "ACTUAL_M": 21,
-    "ABS_ERR_PCT": 15.0,
-    "IN_RANGE": true
-   },
-   {
-    "FILM": "One Night Only",
-    "RELEASE_DATE": "2026-08-07",
-    "RECORD": "V31@D7",
-    "PRED_M": 6.3,
-    "ACTUAL_M": 5.5,
-    "ABS_ERR_PCT": 15.0,
-    "IN_RANGE": true
    }
   ],
   "note": "graded predictions of record (closest horizon before release) against opening weekends"
@@ -278,10 +278,10 @@
    "BENCH": "escapes",
    "METRIC": "escapes_30d",
    "SCOPE": "30d",
-   "VALUE": 3.0,
+   "VALUE": 1.0,
    "TARGET": "<= 0 green, >= 1 red",
    "STATUS": "RED",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "escapes",
@@ -290,7 +290,7 @@
    "VALUE": 0.0,
    "TARGET": "<= 0 green, >= 1 red",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
@@ -305,10 +305,10 @@
    "BENCH": "forecast",
    "METRIC": "beats_naive",
    "SCOPE": "all",
-   "VALUE": 0.15087539466812183,
+   "VALUE": 0.1651709666917871,
    "TARGET": "model median APE below naive",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
@@ -317,25 +317,7 @@
    "VALUE": null,
    "TARGET": "",
    "STATUS": "NO DATA",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "bias_log",
-   "SCOPE": "all",
-   "VALUE": 0.18793392455826227,
-   "TARGET": "|bias| < 0.25",
-   "STATUS": "INFO",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "bias_log",
-   "SCOPE": "d3",
-   "VALUE": 0.2058447710381982,
-   "TARGET": "|bias| < 0.25",
-   "STATUS": "INFO",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
@@ -344,16 +326,16 @@
    "VALUE": 0.29981659051880166,
    "TARGET": "|bias| < 0.25",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
    "METRIC": "bias_log",
-   "SCOPE": "d14",
-   "VALUE": -0.7382395133728573,
+   "SCOPE": "d3",
+   "VALUE": 0.2024206912051098,
    "TARGET": "|bias| < 0.25",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
@@ -362,16 +344,61 @@
    "VALUE": -0.19224015045664147,
    "TARGET": "|bias| < 0.25",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "bias_log",
+   "SCOPE": "all",
+   "VALUE": 0.17344715791141474,
+   "TARGET": "|bias| < 0.25",
+   "STATUS": "INFO",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "bias_log",
+   "SCOPE": "d14",
+   "VALUE": -0.7382395133728573,
+   "TARGET": "|bias| < 0.25",
+   "STATUS": "INFO",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "coverage",
+   "SCOPE": "d7",
+   "VALUE": 0.5,
+   "TARGET": "backtest V5 expects 70%",
+   "STATUS": "INSUFFICIENT",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "coverage",
+   "SCOPE": "d14",
+   "VALUE": 0.0,
+   "TARGET": "backtest V5 expects 70%",
+   "STATUS": "INSUFFICIENT",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
    "METRIC": "coverage",
    "SCOPE": "d3",
-   "VALUE": 0.5714285714285714,
+   "VALUE": 0.5333333333333333,
    "TARGET": "backtest V5/V7 expects 69%",
-   "STATUS": "GREEN",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "STATUS": "AMBER",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "coverage",
+   "SCOPE": "all",
+   "VALUE": 0.4782608695652174,
+   "TARGET": "backtest V5/V7 expects 68%",
+   "STATUS": "RED",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
@@ -380,34 +407,7 @@
    "VALUE": 0.4,
    "TARGET": "backtest V5 expects 65%",
    "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "coverage",
-   "SCOPE": "all",
-   "VALUE": 0.5,
-   "TARGET": "backtest V5/V7 expects 68%",
-   "STATUS": "AMBER",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "coverage",
-   "SCOPE": "d14",
-   "VALUE": 0.0,
-   "TARGET": "backtest V5 expects 70%",
-   "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "coverage",
-   "SCOPE": "d7",
-   "VALUE": 0.5,
-   "TARGET": "backtest V5 expects 70%",
-   "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
@@ -416,7 +416,16 @@
    "VALUE": 1.0,
    "TARGET": "films whose prediction moves >10% on today's data",
    "STATUS": "INFO",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "median_ape",
+   "SCOPE": "all",
+   "VALUE": 0.5081209480659401,
+   "TARGET": "backtest V5/V7 band p05-p95",
+   "STATUS": "RED",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
@@ -425,25 +434,16 @@
    "VALUE": 0.36740640281301296,
    "TARGET": "backtest V5 band p05-p95",
    "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
    "METRIC": "median_ape",
    "SCOPE": "d3",
-   "VALUE": 0.5044549681572145,
+   "VALUE": 0.5007889882484888,
    "TARGET": "backtest V5/V7 band p05-p95",
    "STATUS": "RED",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "median_ape",
-   "SCOPE": "d21",
-   "VALUE": 0.5551186351473525,
-   "TARGET": "backtest V5 band p05-p95",
-   "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
@@ -452,16 +452,16 @@
    "VALUE": 0.522045392014277,
    "TARGET": "backtest V5 band p05-p95",
    "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
    "METRIC": "median_ape",
-   "SCOPE": "all",
-   "VALUE": 0.5150831700401086,
-   "TARGET": "backtest V5/V7 band p05-p95",
-   "STATUS": "RED",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "SCOPE": "d21",
+   "VALUE": 0.5551186351473525,
+   "TARGET": "backtest V5 band p05-p95",
+   "STATUS": "INSUFFICIENT",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "kat",
@@ -470,7 +470,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-20T14:27:30.990000"
+   "RUN_AT": "2026-11-27T14:07:24.139000"
   },
   {
    "BENCH": "kat",
@@ -479,7 +479,7 @@
    "VALUE": 1.0,
    "TARGET": "<= 0 green, >= 1 red",
    "STATUS": "RED",
-   "RUN_AT": "2026-11-20T14:27:30.990000"
+   "RUN_AT": "2026-11-27T14:07:24.139000"
   },
   {
    "BENCH": "kat",
@@ -488,7 +488,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-20T14:27:30.990000"
+   "RUN_AT": "2026-11-27T14:07:24.139000"
   },
   {
    "BENCH": "kat",
@@ -497,7 +497,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-20T14:27:30.990000"
+   "RUN_AT": "2026-11-27T14:07:24.139000"
   },
   {
    "BENCH": "kat",
@@ -506,7 +506,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-20T14:27:30.990000"
+   "RUN_AT": "2026-11-27T14:07:24.139000"
   },
   {
    "BENCH": "kat",
@@ -515,7 +515,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-20T14:27:30.990000"
+   "RUN_AT": "2026-11-27T14:07:24.139000"
   },
   {
    "BENCH": "kat",
@@ -524,7 +524,7 @@
    "VALUE": 0.0,
    "TARGET": "known answer reproduced",
    "STATUS": "PASS",
-   "RUN_AT": "2026-11-20T14:27:30.990000"
+   "RUN_AT": "2026-11-27T14:07:24.139000"
   },
   {
    "BENCH": "kat",
@@ -533,7 +533,7 @@
    "VALUE": 1.0,
    "TARGET": "known answer reproduced",
    "STATUS": "FAIL",
-   "RUN_AT": "2026-11-20T14:27:30.990000"
+   "RUN_AT": "2026-11-27T14:07:24.139000"
   },
   {
    "BENCH": "lessons",
@@ -542,16 +542,16 @@
    "VALUE": 0.0,
    "TARGET": "<= 0 green, >= 1 red",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "reviews",
    "METRIC": "gruney_evidence_rate",
    "SCOPE": "30d",
-   "VALUE": 0.9960159362549801,
+   "VALUE": 0.9956709956709957,
    "TARGET": ">= 0.9 green, < 0.7 red",
    "STATUS": "GREEN",
-   "RUN_AT": "2026-11-20T14:10:00.999000"
+   "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "reviews",
