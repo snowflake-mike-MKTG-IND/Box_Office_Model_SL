@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:01:16",
+ "generated_at": "2026-12-18T22:01:19",
  "model": "OW_PREDICTION_V31",
  "production_version": "V7",
  "versions": [
@@ -322,6 +322,24 @@
   {
    "BENCH": "forecast",
    "METRIC": "bias_log",
+   "SCOPE": "d14",
+   "VALUE": -0.7382395133728573,
+   "TARGET": "|bias| < 0.25",
+   "STATUS": "INFO",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "bias_log",
+   "SCOPE": "all",
+   "VALUE": 0.17344715791141474,
+   "TARGET": "|bias| < 0.25",
+   "STATUS": "INFO",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "bias_log",
    "SCOPE": "d7",
    "VALUE": 0.29981659051880166,
    "TARGET": "|bias| < 0.25",
@@ -348,20 +366,20 @@
   },
   {
    "BENCH": "forecast",
-   "METRIC": "bias_log",
-   "SCOPE": "all",
-   "VALUE": 0.17344715791141474,
-   "TARGET": "|bias| < 0.25",
-   "STATUS": "INFO",
+   "METRIC": "coverage",
+   "SCOPE": "d14",
+   "VALUE": 0.0,
+   "TARGET": "backtest V5 expects 70%",
+   "STATUS": "INSUFFICIENT",
    "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
    "BENCH": "forecast",
-   "METRIC": "bias_log",
-   "SCOPE": "d14",
-   "VALUE": -0.7382395133728573,
-   "TARGET": "|bias| < 0.25",
-   "STATUS": "INFO",
+   "METRIC": "coverage",
+   "SCOPE": "d21",
+   "VALUE": 0.4,
+   "TARGET": "backtest V5 expects 65%",
+   "STATUS": "INSUFFICIENT",
    "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
@@ -376,10 +394,10 @@
   {
    "BENCH": "forecast",
    "METRIC": "coverage",
-   "SCOPE": "d14",
-   "VALUE": 0.0,
-   "TARGET": "backtest V5 expects 70%",
-   "STATUS": "INSUFFICIENT",
+   "SCOPE": "all",
+   "VALUE": 0.4782608695652174,
+   "TARGET": "backtest V5/V7 expects 68%",
+   "STATUS": "RED",
    "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
@@ -393,29 +411,29 @@
   },
   {
    "BENCH": "forecast",
-   "METRIC": "coverage",
-   "SCOPE": "all",
-   "VALUE": 0.4782608695652174,
-   "TARGET": "backtest V5/V7 expects 68%",
-   "STATUS": "RED",
-   "RUN_AT": "2026-11-27T14:10:44.249000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "coverage",
-   "SCOPE": "d21",
-   "VALUE": 0.4,
-   "TARGET": "backtest V5 expects 65%",
-   "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-27T14:10:44.249000"
-  },
-  {
-   "BENCH": "forecast",
    "METRIC": "data_error_films",
    "SCOPE": "all",
    "VALUE": 1.0,
    "TARGET": "films whose prediction moves >10% on today's data",
    "STATUS": "INFO",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "median_ape",
+   "SCOPE": "d14",
+   "VALUE": 0.522045392014277,
+   "TARGET": "backtest V5 band p05-p95",
+   "STATUS": "INSUFFICIENT",
+   "RUN_AT": "2026-11-27T14:10:44.249000"
+  },
+  {
+   "BENCH": "forecast",
+   "METRIC": "median_ape",
+   "SCOPE": "d21",
+   "VALUE": 0.5551186351473525,
+   "TARGET": "backtest V5 band p05-p95",
+   "STATUS": "INSUFFICIENT",
    "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {
@@ -443,24 +461,6 @@
    "VALUE": 0.5007889882484888,
    "TARGET": "backtest V5/V7 band p05-p95",
    "STATUS": "RED",
-   "RUN_AT": "2026-11-27T14:10:44.249000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "median_ape",
-   "SCOPE": "d14",
-   "VALUE": 0.522045392014277,
-   "TARGET": "backtest V5 band p05-p95",
-   "STATUS": "INSUFFICIENT",
-   "RUN_AT": "2026-11-27T14:10:44.249000"
-  },
-  {
-   "BENCH": "forecast",
-   "METRIC": "median_ape",
-   "SCOPE": "d21",
-   "VALUE": 0.5551186351473525,
-   "TARGET": "backtest V5 band p05-p95",
-   "STATUS": "INSUFFICIENT",
    "RUN_AT": "2026-11-27T14:10:44.249000"
   },
   {

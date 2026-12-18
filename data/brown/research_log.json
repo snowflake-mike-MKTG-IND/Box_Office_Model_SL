@@ -1,6 +1,45 @@
 {
- "generated_at": "2026-12-11T22:01:18",
+ "generated_at": "2026-12-18T22:01:20",
  "studies": [
+  {
+   "STUDY_ID": "S-1218-8b4ff7",
+   "TITLE": "Point-in-time demand percentiles (serve-time normalization) vs stored all-universe percentiles",
+   "HYPOTHESIS": "Ranking each test film's Trends/Wikipedia demand only against its training fold's films (serve-consistent) is non-inferior to V7's stored all-universe percentiles: latest-horizon aLoss r=2 CI upper bound < +0.02",
+   "PRIMARY_METRIC": "aLoss r=2, latest horizon per film, paired film bootstrap 10000",
+   "DECISION_RULE": "Recommend PIT if CI upper < +0.02 and no horizon or size subgroup worse by more than its CI half-width; else no-change",
+   "HORIZONS": "21,14,7,3",
+   "STATUS": "CLOSED",
+   "OUTCOME": "recommend",
+   "RESULT": "PIT non-inferior (pre-registered rule met): latest aLoss -0.006 [-0.016,+0.004], 138 films; <$60M -0.008 [-0.019,+0.002] (115), >=$60M +0.006 [-0.020,+0.032] (23); no horizon/size worse beyond its half-width (worst >=$60M d-14 +0.023 [-0.001,+0.050]). Range misses -2.2 pts [-5.8,+1.4]. Stored vs serve-time percentiles differ by 0.03 on average. Tie on accuracy; recommend on serve consistency.",
+   "OPENED_AT": "2026-12-18T08:02:38.651000",
+   "CLOSED_AT": "2026-12-18T08:13:25.736000"
+  },
+  {
+   "STUDY_ID": "S-1218-c88f96",
+   "TITLE": "LARGE+ upper-tail ceiling, presale feasibility, saturation flag",
+   "HYPOTHESIS": "An uncapped raw-demand tail head or raw log-demand features lower aLoss for >=$100M openers without hurting overall aLoss",
+   "PRIMARY_METRIC": "aLoss r=2 latest per film, paired film bootstrap, Holm; slices <60M, >=60M, >=50M, >=100M, >=150M",
+   "DECISION_RULE": "Recommend->shadow if overall Holm CI upper<0, or overall tie (diff<=+0.005) and >=100M slice CI upper<0, with no horizon or <60M worse beyond CI half-width; else no-change",
+   "HORIZONS": "21,14,7,3",
+   "STATUS": "CLOSED",
+   "OUTCOME": "no-change",
+   "RESULT": "138 films, same-day BASE latest aLoss 0.485. A_RAW +0.008 [-0.004,+0.021] tie; B_HEAD_BLEND +0.011 [-0.006,+0.031] tie, worse <60M +0.019 [+0.002,+0.042]; C_HEAD_MAX +0.030 [+0.001,+0.069] worse, <60M +0.039. >=100M (9 films) latest: C -0.065 [-0.166,+0.044] tie, B -0.039 tie; >=150M n=2 descriptive. Presales: no data in SPARK_PAR_DEMO; prior Mike constraint (V25, Jun 8) bars presales; no arm run. Flag: pre-registered >=0.98 on Trends/Wiki/YT flags 0 holdout rows; exploratory >=0.95 flags 2 films (Odyssey, Spider-Man BND), both >=100M and under-predicted, log bias -0.47.",
+   "OPENED_AT": "2026-12-17T22:28:47.472000",
+   "CLOSED_AT": "2026-12-17T22:32:05.998000"
+  },
+  {
+   "STUDY_ID": "S-1217-874807",
+   "TITLE": "Demand trajectory: change in Trends/Wiki/YT since earlier horizons vs V7",
+   "HYPOTHESIS": "Adding past-only per-film demand deltas (since d-21, or since the previous horizon) lowers latest-horizon aLoss r=2 vs a same-day V7 baseline",
+   "PRIMARY_METRIC": "aLoss r=2, latest horizon per film, paired film bootstrap, Holm",
+   "DECISION_RULE": "Shadow an arm if Holm 95% CI upper < 0 and no horizon or size subgroup worse by more than its CI half-width; else no-change",
+   "HORIZONS": "21,14,7,3",
+   "STATUS": "CLOSED",
+   "OUTCOME": "no-change",
+   "RESULT": "Tie, keep V7. Latest aLoss: A_SINCE21 +0.008 [-0.002,+0.018], B_LASTSTEP +0.009 [-0.002,+0.018], Holm p=0.20, n=138; ties at every horizon and both size groups (<60M n=115, >=60M n=23). MAPE +0.5/+0.6 pts (tie). D_YT inert: LOG_YT is constant per film across horizons in the frame, so only GT/Wiki deltas were tested (mean within-film SD 0.06 pctile).",
+   "OPENED_AT": "2026-12-17T08:01:35.946000",
+   "CLOSED_AT": "2026-12-17T08:04:48.306000"
+  },
   {
    "STUDY_ID": "S-1211-d66ffc",
    "TITLE": "Midweek openers: exclude or weekday flag vs V7 (first Fri-Sun target)",
